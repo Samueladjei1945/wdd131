@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Suggest a Ghanaian dish or recipe for Taste of Ghana.">
+  <meta name="author" content="Adjei Tutu Samuel">
+  <title>Contact | Taste of Ghana</title>
+  <link rel="stylesheet" href="styles/site.css">
+  <script src="scripts/site.js" defer></script>
+  <script src="scripts/contact.js" defer></script>
+</head>
+<body data-page="contact">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">Taste <span>of</span> Ghana</a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <span aria-hidden="true">☰</span><span class="menu-label">Menu</span>
+      </button>
+      <nav class="site-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="index.html" data-page="home">Home</a><a href="dishes.html" data-page="dishes">Dishes</a><a href="recipes.html" data-page="recipes">Recipes</a><a href="regions.html" data-page="regions">Regions</a><a href="contact.html" data-page="contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main-content">
+    <section class="container page-intro">
+      <p class="eyebrow">Your table belongs here</p>
+      <h1>Share a food story</h1>
+      <p>What dish should we feature next? Tell us about a food, family recipe or cooking tip you love.</p>
+    </section>
+    <section class="container contact-layout">
+      <form class="form-panel" id="suggestion-form">
+        <h2>Suggest a dish or recipe</h2>
+        <div class="form-grid">
+          <label for="name">Your name
+            <input id="name" name="name" autocomplete="name" required>
+          </label>
+          <label for="email">Email address
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </label>
+          <label for="dish-name">Dish name
+            <input id="dish-name" name="dish" required>
+          </label>
+          <label for="suggestion-type">Suggestion type
+            <select id="suggestion-type" name="type">
+              <option value="dish">A dish to add</option>
+              <option value="recipe">A recipe</option>
+              <option value="story">A food story or tip</option>
+            </select>
+          </label>
+          <label class="full-width" for="message">Why should we feature it?
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </label>
+          <div class="full-width">
+            <button class="button" type="submit">Send suggestion</button>
+            <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner"><p>&copy; <span id="current-year"></span> Adjei Tutu Samuel · Ghana</p><a href="references.html">References</a></div>
+  </footer>
+</body>
+</html>
